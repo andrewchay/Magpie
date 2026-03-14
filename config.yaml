@@ -1,0 +1,20 @@
+project:
+  name: Magpie
+  version: "0.1.0"
+
+observation:
+  visibility: hidden
+  her_root: "/Users/chaihao/LLM/Her"
+  him_root: "/Users/chaihao/LLM/Him"
+  timeline_limit: 20
+
+orchestration:
+  her_profile: "self-aware authentic growth mindset empathetic warm"
+  him_profile: "self-aware authentic growth mindset empathetic warm"
+  topic_preferences:
+    - values
+    - dreams
+    - future
+    - boundaries
+    - memories
+    - fears

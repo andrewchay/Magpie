@@ -1,0 +1,44 @@
+// OpenClaw sample for Her + Him + Magpie.
+// Validate with: openclaw config validate
+{
+  gateway: {
+    mode: "local",
+    port: 18789,
+  },
+
+  hooks: {
+    enabled: true,
+    // allowRequestSessionKey: true,
+  },
+
+  agents: {
+    defaults: {
+      heartbeat: {
+        every: "0m",
+      },
+    },
+    list: [
+      {
+        id: "her",
+        workspace: "/Users/chaihao/LLM/Her",
+      },
+      {
+        id: "him",
+        workspace: "/Users/chaihao/LLM/Him",
+      },
+      {
+        id: "magpie",
+        workspace: "/Users/chaihao/LLM/Magpie",
+        heartbeat: {
+          every: "6h",
+        },
+      },
+    ],
+  },
+
+  // Add your real channel config here.
+  channels: {
+    // telegram: { ... },
+    // whatsapp: { ... },
+  },
+}
